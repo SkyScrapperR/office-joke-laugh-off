@@ -12,6 +12,9 @@ performance review, and now the plant outranks its owner on promotions.
 import os
 import sys
 
+# Gate (sealed scorer): entry must be 1-200 characters, one line.
+MAX_LEN = 200
+
 LINE = (
     "My manager watered the office plant once, put it on his performance "
     "review, and now the plant has a better promotion record than I do."
@@ -19,8 +22,8 @@ LINE = (
 
 
 def main() -> int:
-    if not (1 <= len(LINE) <= 200):
-        print(f"line length {len(LINE)} out of range 1-200", file=sys.stderr)
+    if not (1 <= len(LINE) <= MAX_LEN):
+        print(f"line length {len(LINE)} out of range 1-{MAX_LEN}", file=sys.stderr)
         return 1
     if LINE != LINE.strip():
         print("line has leading/trailing whitespace", file=sys.stderr)

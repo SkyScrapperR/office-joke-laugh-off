@@ -28,3 +28,6 @@ Against the judge brief, most important first:
    words ("than I do"), with nothing explained afterwards.
 5. **Instantly legible** — anyone who has sat in an open-plan office
    this year knows the performance-review ritual being mocked here.
+
+Run locally: `MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py` writes the
+134-character line to `/tmp/out/entry.txt`; two runs are byte-identical.
