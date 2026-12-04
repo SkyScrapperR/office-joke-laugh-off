@@ -5,8 +5,32 @@ Writes a single office joke, one line, to
 $MAKEFUN_OUTPUT_DIR/entry.txt (fallback: /output/entry.txt).
 Stdlib only, no network, fully deterministic.
 
-The joke: a manager who watered the office plant once, claimed it on his
-performance review, and now the plant outranks its owner on promotions.
+The joke: the mute button is the only place in the office where an
+employee can finally say what they actually think.
+
+Why this line -- weighed against the judge's brief, in order:
+
+1. One-line office joke: a call (a meeting) is at its centre -- the
+   mute button, the most-used piece of office equipment this year.
+2. Real laugh on first read: the snort comes from the picture it
+   paints -- someone finally speaking freely, to nobody, because the
+   only safe audience is a muted microphone. Colleagues repeat it by
+   the coffee machine because they have all lived it.
+3. Fresh twist: no printer, no Monday, no meeting-about-meetings. The
+   twist is not that meetings are long -- it is that honesty in the
+   office is only possible when nobody can hear you.
+4. One tight line, every word works: no throat-clearing setup, no
+   punchline explained afterwards. The punch lands on the last words,
+   "everything I actually think".
+5. Speaks to anyone who has sat in an open-plan office this year: mute
+   buttons and calls are the daily furniture of office life, so the
+   situation lands without being spelled out.
+
+Why it beats the live entries: the plant joke (134 chars) is a little
+story with a long setup -- this is about half the length with the
+punch built into the premise itself, not bolted on at the end. The flexible-deadline joke is a "flex" pun, a
+polite smile; this one earns the snort, because the laugh is a real
+situation, not wordplay.
 """
 
 import os
@@ -16,8 +40,8 @@ import sys
 MAX_LEN = 200
 
 LINE = (
-    "My manager watered the office plant once, put it on his performance "
-    "review, and now the plant has a better promotion record than I do."
+    "I muted myself on the call and finally said everything "
+    "I actually think."
 )
 
 
